@@ -1,17 +1,20 @@
 A Collection of audio files that I've collected over the years.
 
-# Music
-Browse
-Downloads All
+## Music
+* [Browse](https://github.com/TheArchyvist/Audio/wiki/Music)
+* Download All
 
-# OST Collection
-Browse
-Downloads All
+## OST Collection
+* Browse
+* Download All
 
-# Audiobooks
-Browse
-Downloads All
+## Audiobooks
+* Browse
+* Download All
 
-# Flac Collection
-Browse
-Downloads All
+## Flac Collection
+* Browse
+* Download All
+
+## Other Articles
+* How to Download Everything
