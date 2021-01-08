@@ -1,6 +1,12 @@
 ![](https://github.com/TheArchyvist/Audio/blob/master/Assests/Music%20Collection%20Banner.png)
 A collection of music that I've collected throughout the years. Mind you, this collection is always expanding, so be sure to come check out what has been updated!
 
+# Numbers (#)
+| #            |
+|--------------|
+| 3 Doors Down |
+| 50 Cent      |
+
 # A
 | A1                       | A2                   | A3                     | A4                  |
 |--------------------------|----------------------|------------------------|---------------------|
